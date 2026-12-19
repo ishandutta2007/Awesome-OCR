@@ -53,6 +53,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** b
 | **[ABBYY Vantage](https://www.abbyy.com/vantage/)** | High-accuracy enterprise Intelligent Document Processing (IDP). | **~$1.6B** (Valuation) | Custom (~$0.02/page + setup) | **2,000 pages** (60-day trial) |
 | **[Rossum](https://rossum.ai/)** | AI-native document extraction (acquired by Coupa Software). | **~$1B** (Estimated Valuation) | ~$1,500/mo (Annual) | **14-day trial** |
 | **[OCR.space](https://ocr.space/)** | Lightweight web-based OCR API with a generous free tier for developers. | **~$35M** (Estimated Valuation) | $30/mo for 300,000 requests | **25,000 requests/month** (Free) |
+| **[Translator Max](https://translatormax.com/)** | AI document translation with built-in OCR for scanned PDFs and images; preserves layout and formatting across 65+ languages with batch processing. | Undisclosed (bootstrapped) | Freemium — free plan available | Free tier available; see site for current limits |
 
 > 💡 **Pro Tip:** For high-volume raw text extraction, **OCR.space** offers the most generous permanent free tier. For complex forms, **Amazon Textract** is the industry leader.
 
